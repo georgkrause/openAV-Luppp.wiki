@@ -8,3 +8,6 @@ The main thing about this repository is the testing branch, where i collect all 
 - Right click on a clip allows you to choose the length to be recorded.
 - The top right fader sets the volume for the input. This also applies for recorded clips.
 - When the Mix button is off, there should be no output on the sends, even if the Snd-Button is turned on.
+
+### Developers point of view
+- There is a proposal for a clang-format file for unifying the coding style.
